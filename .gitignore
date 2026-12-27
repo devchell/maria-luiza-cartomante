@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+# Prints privados de clientes. Nunca publique.
+prova_real/
+# Prévias com marca d'água. Só inspiração.
+Referemcia_assets/
+Referências/
+# Imagens de terceiros e fontes de desenho pesadas.
+Paleta_cores/
+docs/design/fotos/
+*.figcraft
+.wrangler/
