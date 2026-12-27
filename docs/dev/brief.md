@@ -20,7 +20,7 @@ O usuário enviou a tabela normal em 27/12/2026. A promoção de ano novo vale a
 | Item da promoção | Promoção | Preço normal de 5 | Desconto no site |
 | --- | --- | --- | --- |
 | 5 perguntas de sim ou não | R$ 5,00 | R$ 10,00 | 50% |
-| 5 perguntas objetivas | R$ 12,00 | R$ 10,00 | Nenhum |
+| 5 perguntas objetivas | R$ 10,00 | R$ 10,00 | Nenhum |
 | 5 perguntas explicativas | R$ 14,00 | R$ 15,00 | 6% |
 | Roda do ano 2027 | R$ 17,00 | Não informado | Nenhum |
 
@@ -32,7 +32,7 @@ O usuário enviou a tabela normal em 27/12/2026. A promoção de ano novo vale a
 | Foco no amor | R$ 10,00 |
 
 - O cálculo usa o preço por pergunta da tabela normal, vezes 5. Ele trata "tiragem" como "pergunta".
-- PENDENTE: o preço das objetivas. Na promoção, 5 perguntas custam R$ 2,00 a mais que na tabela normal.
+- As objetivas custam o mesmo na promoção e na tabela normal. Por isso, o site não mostra desconto nelas (decisão de 27/12/2026).
 - PENDENTE: o preço do Foco no amor. O usuário escreveu R$ 10,00. O folheto "Mesa aberta" mostra R$ 4,00. O site usa R$ 10,00.
 - PENDENTE: o que a Roda do ano inclui.
 - O site não mostra desconto falso. O Código de Defesa do Consumidor proíbe propaganda enganosa (artigo 37).

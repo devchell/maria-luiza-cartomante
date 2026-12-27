@@ -5,7 +5,7 @@ import { limparNome, linkWhatsApp, montarMensagem, nomeServe, promocaoVale, soma
 const itens = [
   { nome: '5 perguntas explicativas', preco: 14, quantidade: 1 },
   { nome: 'Roda do ano 2027', preco: 17, quantidade: 2 },
-  { nome: '5 perguntas objetivas', preco: 12, quantidade: 0 },
+  { nome: '5 perguntas objetivas', preco: 10, quantidade: 0 },
 ];
 
 test('soma e lista só o que foi escolhido', () => {
