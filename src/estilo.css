@@ -384,7 +384,7 @@ section:focus-visible {
   padding: 88px var(--dir) 40px var(--esq);
 }
 .titulo {
-  position: sticky;
+  position: relative;
   z-index: 4;
   top: 0;
   height: 88px;

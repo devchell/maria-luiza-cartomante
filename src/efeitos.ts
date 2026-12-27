@@ -81,6 +81,8 @@ export function iniciarEfeitos() {
       // Título de cada seção: gruda no topo e diminui para dar espaço à leitura.
       for (const titulo of gsap.utils.toArray<HTMLElement>('.titulo')) {
         const secao = titulo.parentElement!;
+        // Só gruda quando o efeito roda. Sem ele, o título grande cobriria a lista.
+        gsap.set(titulo, { position: 'sticky' });
         const cola = gsap.timeline({
           defaults: { ease: 'none' },
           scrollTrigger: {
