@@ -83,7 +83,6 @@ Em 2026-12-27 o cliente escolheu o design C, "Tiragem". Arquivos: `docs/design/C
 
 ## Dados pendentes
 
-- Foto e história da Maria Luiza. O usuário envia depois.
 - Tempo de prática e baralhos.
 - Formato do atendimento e prazo de resposta.
 - Política de privacidade e termos.

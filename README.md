@@ -68,27 +68,25 @@ O arquivo `index.html` guarda nomes, preços, datas e telefone. O código TypeSc
 3. Troque o campo `telephone` no bloco `application/ld+json`.
 4. Abra o link em um celular e confirme a conversa.
 
-### Pôr a foto e a história
+### Mudar a história
 
-A seção "Quem eu sou" espera a foto e a história da Maria Luiza.
+1. Mude o texto da seção `#quem-eu-sou` no arquivo `index.html`.
+2. Confira a seção no celular e no computador.
 
-1. Salve a foto em `public/fotos/`.
-2. Ponha a foto depois do elemento `sobre__frase`:
+### Refazer o recorte da foto
 
-   ```html
-   <div class="sobre__foto" data-moldura>
-     <img src="/fotos/maria-luiza.webp" width="960" height="1200" alt="Maria Luiza" loading="lazy" />
-   </div>
-   ```
+O programa `scripts/foto.py` remove o fundo, aumenta a nitidez e ajusta a cor.
+Ele roda no computador e não envia a foto para nenhum serviço.
+O contorno foi marcado à mão. Ele serve só para a foto atual, de 720×1280.
 
-3. Ponha a história depois do elemento `sobre__como`:
+1. Instale `pillow` e `numpy` no Python.
+2. Rode `python scripts/foto.py "<foto original>" <pasta de saída>`. O programa leva cerca de 1 minuto.
+3. Abra `antes-e-depois.png` e compare o rosto.
+4. Copie os seis arquivos `maria-luiza-*` para `public/fotos/`.
+5. Rode `npm run build`.
 
-   ```html
-   <p class="sobre__historia" data-revela>Texto da história.</p>
-   ```
-
-4. Ajuste `width` e `height` para o tamanho real da foto.
-5. Confira a seção no celular e no computador.
+Para outra foto, marque de novo as constantes `DENTRO`, `FORA` e `LENTE`.
+Não ponha a foto original no repositório.
 
 ## O que muda no fim da promoção
 
@@ -113,6 +111,7 @@ Depois dessa data, ponha os preços normais também no HTML e no bloco `applicat
 | `src/fundo.ts` | Fundo animado |
 | `src/trilho.ts` | Estrela que mostra a rolagem |
 | `src/*.test.ts` | Testes |
+| `scripts/foto.py` | Recorte e nitidez da foto |
 | `public/` | Fotos, ícones, `robots.txt`, `sitemap.xml` e página 404 |
 
 ## SEO

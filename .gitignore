@@ -5,6 +5,8 @@ dist/
 *.local
 # Prints privados de clientes. Nunca publique.
 prova_real/
+# Fotos originais da Maria Luiza. Só a versão tratada vai para o site.
+Imagens da Maria Luiza/
 # Prévias com marca d'água. Só inspiração.
 Referemcia_assets/
 Referências/

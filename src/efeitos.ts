@@ -115,8 +115,8 @@ export function iniciarEfeitos() {
       const moldura = document.querySelector('[data-moldura]');
       if (moldura) gsap.fromTo(
         moldura,
-        { y: largo ? 90 : 30, rotation: 2.5 },
-        { y: largo ? -40 : 0, rotation: 0, ease: 'none', scrollTrigger: { trigger: '.sobre__corpo', start: 'top bottom', end: 'center center', scrub: 0.4 } },
+        { y: largo ? 90 : 30 },
+        { y: largo ? -40 : 0, ease: 'none', scrollTrigger: { trigger: '.sobre__corpo', start: 'top bottom', end: 'center center', scrub: 0.4 } },
       );
 
       // Entrada das demais partes.
